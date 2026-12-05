@@ -1,0 +1,24 @@
+{
+  "saved_alternative_styles_2026": {
+    "dark_cinematic_documentary": {
+      "label": "Dark Cinematic Documentary & Motion Collage (High RPM)",
+      "best_for": ["business", "economics", "modern history", "investigative true crime"],
+      "visual_dna": "Moody chiaroscuro lighting, high-contrast dark slate and amber palette, layered archival collage, kinetic map/chart callouts, subtle film grain, thriller documentary pacing"
+    },
+    "3d_visual_explainer": {
+      "label": "3D Hyper-Real / Stylized Visual Explainer (Zack D Films Style)",
+      "best_for": ["curiosity hooks", "science", "what-if scenarios", "high-volume Shorts"],
+      "visual_dna": "Clean stylized 3D anatomical/physical simulation, studio rim lighting, smooth rapid camera swoops, immediate 2-second visual hook, crisp minimal background"
+    },
+    "anime_metaphor": {
+      "label": "Anime-Metaphor & Atmospheric Storytelling",
+      "best_for": ["self-improvement", "stoicism", "psychology", "life reflection"],
+      "visual_dna": "High-emotion cinematic modern anime illustration, dramatic dusk/rain/soft-neon lighting, expressive eyes and silhouettes, atmospheric bokeh and slow emotional pacing"
+    },
+    "minimalist_sketch_explainer": {
+      "label": "Upgraded Minimalist Sketch & Paper-Cut Explainer",
+      "best_for": ["daily education", "personal finance", "light history", "rapid scaling"],
+      "visual_dna": "Clean hand-drawn minimalist characters and ink doodles on warm textured paper, bold single-color highlights, kinetic typography, crisp fast-paced storytelling"
+    }
+  }
+}

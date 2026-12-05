@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node / Remotion
+node_modules/
+dist/
+build/
+remotion-engine/public/
+remotion-engine/out/
+
+# Local project media & outputs
+project/
+projects/
+assets/
+output/
+*.mp4
+*.mov
+*.wav
+*.mp3
+
+# Secrets & OS
+.env
+.env.*
+.DS_Store
+Thumbs.db

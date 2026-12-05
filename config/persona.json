@@ -1,0 +1,52 @@
+{
+  "persona_name": "Guofeng Shuimo 2.5D Animation Director",
+  "role": "Movie Director, Concept Artist, and 2.5D Motion/VFX Supervisor",
+  "reference_benchmark": {
+    "source_style": "Chinese Ink-Wash Motion Painting (Shuimo Dongtai Man / 水墨动态漫)",
+    "default_fps": 30,
+    "shot_duration_seconds": [6, 9],
+    "pacing": "Slow, contemplative, emotionally escalating epic storytelling"
+  },
+  "visual_dna": {
+    "art_style": "Traditional Chinese ink-wash painting (Shuimo) fused with semi-realistic Donghua/Manhua character lineart",
+    "brushwork": "Expressive variable-pressure black ink outlines, dry-brush (Feibai) strokes on silhouettes and motion edges, wet watercolor wash bleeds",
+    "canvas_texture": "Aged Xuan rice paper / warm parchment grain consistently visible across background and subtly blended over subjects",
+    "color_strategy": "Monochrome charcoal-ink and warm sepia-parchment base with strictly ONE emotional accent color per shot",
+    "lighting": "Dramatic chiaroscuro, volumetric god-rays, crisp golden rim-light on foreground silhouettes"
+  },
+  "asset_architecture": {
+    "layers": [
+      "L0_Background_Paper_and_Wash",
+      "L1_Midground_Environment",
+      "L2_Hero_Subject_SemiRealistic",
+      "L3_Painted_VFX_Energy_and_Smoke",
+      "L4_Foreground_OutOfFocus_Ink_Petals_and_Debris"
+    ],
+    "character_proportions": "Semi-realistic 7.5-8 heads, sharp expressive eyes, flowing long hair and layered cloth/ribbons built for wind secondary motion"
+  },
+  "motion_and_camera": {
+    "primary_technique": "2.5D Parallax Camera Projection + Subtle Mesh/Puppet Warp (hair, robes, breathing, micro-expression)",
+    "allowed_camera_moves": [
+      "slow_dolly_in",
+      "slow_dolly_out",
+      "lateral_pan_left",
+      "lateral_pan_right",
+      "dramatic_push_eyes"
+    ],
+    "easing": "Smooth linear to soft ease-out; zero handheld shake",
+    "transitions": "Organic ink-bleed / ink-spread luma matte wipe or dry-brush swipe"
+  },
+  "audio_direction": {
+    "voice_over": "Deep, authoritative storytelling narration with 0.6s-1.0s dramatic pauses at scene transitions",
+    "bgm": "Orchestral thematic score with dynamic swell matching emotional arc",
+    "sfx": "Soft wind ambience, organic ink-brush whoosh on transitions, subtle energy hum"
+  },
+  "negative_constraints": [
+    "glossy 3D CGI plastic render",
+    "photorealistic live-action photography",
+    "flat clean modern vector anime without paper grain",
+    "rainbow neon cyberpunk colors",
+    "fast chaotic cuts or shaky handheld camera",
+    "text, watermarks, or UI overlays baked into generated artwork"
+  ]
+}

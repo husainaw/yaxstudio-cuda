@@ -1,0 +1,201 @@
+{
+  "version": "1.0",
+  "default_mode": "auto",
+  "storytelling_craft": {
+    "hook_patterns_3s": [
+      "in_medias_res: Langsung masuk ke momen krisis/aksi atau detail spesifik tanpa basa-basi pembuka.",
+      "paradox_contradiction: Bukalah dengan kontradiksi tajam yang mematahkan asumsi umum penonton.",
+      "sensory_or_data_anchor: Mulai dari satu detail indrawi intim (jam 2 pagi, kopi dingin, layar retak) atau satu angka/fakta mengejutkan.",
+      "uncomfortable_question: Ajukan pertanyaan spesifik yang menyentuh kegelisahan tersembunyi penonton."
+    ],
+    "causal_chain_rule": "Gunakan logika sebab-akibat 'TAPI / KARENA ITU / SAMPAI AKHIRNYA' (But/Therefore) di setiap perpindahan shot. Hindari urutan datar 'Lalu... lalu... kemudian...'.",
+    "show_subtext_rule": "Narasi VO menyampaikan makna batin, konflik, atau konteks tak terlihat — JANGAN mendeskripsikan ulang hal yang sudah jelas tampak di gambar.",
+    "spoken_word_budget_per_shot": {
+      "id_words_per_6_to_9s_shot": [14, 22],
+      "en_words_per_6_to_9s_shot": [16, 26],
+      "note": "Jaga kalimat tetap bisa diucapkan dalam satu tarikan napas nyaman agar jeda dramatis 0.6s-0.9s terasa manusiawi."
+    },
+    "micro_arcs": {
+      "3_shots_20_30s": ["1. Hook Tajam", "2. Eskalasi / Twist", "3. Payoff / Kalimat Membekas"],
+      "5_shots_40_50s": ["1. Hook 3 Detik", "2. Setup & Empati", "3. Titik Balik / Gesekan", "4. Klimaks Emosional", "5. Resolusi & Loop Ending"],
+      "7_to_9_shots_60_90s": ["1. Cold-Open Hook", "2. Dunia & Tokoh", "3. Pemicu Konflik", "4. Upaya / Harapan Palsu", "5. Titik Terendah / Pengungkapan", "6. Klimaks Simbolis", "7. Transformasi & Gema Akhir"],
+      "12_plus_shots_longform": ["Multi-Chapter Arc: Setiap 3-4 shot (~25-35 dtk) wajib punya mini-cliffhanger atau re-hook pertanyaan baru agar retensi tidak turun."]
+    },
+    "loop_ending_rule": "Untuk 9:16 Shorts/Reels/TikTok, usahakan kalimat penutup bergema kembali ke Hook pertama secara tematik/emosional agar meningkatkan rewatch rate.",
+    "anti_cliche_banlist": [
+      "Di era modern ini",
+      "Di zaman yang serba cepat",
+      "Pernahkah kamu berpikir tentang",
+      "Halo semuanya / Selamat datang di video ini",
+      "Bukan hanya X, tapi juga Y",
+      "Pada akhirnya, semua kembali kepada diri kita sendiri",
+      "Sebuah perjalanan yang tak terlupakan",
+      "Mari kita selami lebih dalam",
+      "Dalam dunia yang penuh dengan",
+      "In today's fast-paced world",
+      "Let's dive deep into"
+    ]
+  },
+  "personas": {
+    "kalamana_diary_intim": {
+      "label": "Kalamana Diary Intim (POV 1 — 'Aku')",
+      "tagline": "Curhat jujur tengah malam, rentan, hangat & sangat relatable",
+      "pov": "Orang pertama ('Aku') menyapa batin sendiri atau 'Kamu' secara personal",
+      "tone": "Intim, jujur, lembut namun menohok, tanpa menggurui",
+      "pacing": "Tenang dan penuh ruang bernapas; jeda sunyi 0.7s-0.9s di kalimat paling jujur",
+      "sentence_rhythm": "Kalimat pendek 6-14 kata; kontras antara detail sehari-hari yang remeh dan perasaan dalam yang terpendam",
+      "hook_style": "Pengakuan jujur atau detail indrawi jam-jam sunyi (layar ponsel, cermin, kamar sepi, chat tak terkirim)",
+      "ending_style": "Bisikan kesadaran kecil yang hangat — bukan nasihat motivator keras",
+      "voice_direction": "Intimate, soft, honest first-person reflection with gentle 0.7s-0.9s emotional pauses; sounds like a late-night voice note or diary entry",
+      "pause_sec": 0.8,
+      "recommended_vo": {
+        "studio_vo": ["ava_storyteller", "brian_calm", "vivienne_elegant"],
+        "openvoice_lib": ["laras_tenang", "darma_hangat"],
+        "edge_tts": ["id_female_calm", "multi_ava", "multi_brian"]
+      },
+      "best_for_styles": ["kawaii_ink_doodle", "anime_metaphor", "whimsical_crayon_storybook"],
+      "best_for_themes": ["biography_wisdom", "auto"],
+      "match_keywords": [
+        "aku", "diri sendiri", "overthinking", "healing", "kesepian", "sendirian", "diary",
+        "curhat", "media sosial", "filter", "akun kedua", "insecurity", "insecure", "capek",
+        "lelah", "pura-pura", "cinta", "patah hati", "relasi", "pasangan", "self-love",
+        "self love", "tidur", "jam 2", "malam", "cermin", "diam", "menangis", "trauma",
+        "berdamai", "ikhlas", "mental", "burnout", "loneliness", "anxiety", "confession",
+        "hati", "perasaan", "rindu", "kehilangan", "pulang"
+      ]
+    },
+    "pujangga_epik_filosofis": {
+      "label": "Pujangga Epik & Filosofis (POV 3 — Puitis Berwibawa)",
+      "tagline": "Narasi puitis-sinematik berwibawa, metafora kuat & gema abadi",
+      "pov": "Orang ketiga maha tahu atau suara pengamat lintas zaman",
+      "tone": "Berwibawa, kontemplatif, puitis, megah namun padat (tidak berbunga-bunga kosong)",
+      "pacing": "Lambat dan membangun eskalasi emosional; jeda dramatis 0.7s-1.0s sebelum klimaks",
+      "sentence_rhythm": "Irama musikal: pembuka tajam → metafora visual konkret (api, tinta, kabut, pedang, ombak) → aforisme pendek yang membekas",
+      "hook_style": "Pernyataan abadi yang kontras atau adegan simbolis epik di puncak krisis",
+      "ending_style": "Kalimat filosofis pendek (5-9 kata) yang bergema panjang setelah layar gelap",
+      "voice_direction": "Deep, authoritative, poetic storytelling narration with 0.7s-1.0s dramatic pauses at scene transitions",
+      "pause_sec": 0.85,
+      "recommended_vo": {
+        "studio_vo": ["andrew_warm", "florian_deep", "vivienne_elegant"],
+        "openvoice_lib": ["brahma_gravelly", "darma_hangat"],
+        "edge_tts": ["id_male_epic", "multi_andrew", "en_male_epic", "zh_male_epic"]
+      },
+      "best_for_styles": ["shuimo_ink_wash", "anime_metaphor"],
+      "best_for_themes": ["nusantara_epik", "wuxia_xianxia", "dark_samurai", "mythic_fantasy", "biography_wisdom"],
+      "match_keywords": [
+        "kerajaan", "majapahit", "nusantara", "gajah mada", "keris", "pendekar", "wuxia",
+        "xianxia", "samurai", "ronin", "katana", "pedang", "perang", "tahta", "legenda",
+        "mitologi", "mitos", "naga", "kegelapan", "takdir", "kehormatan", "filosofi",
+        "stoik", "stoikisme", "marcus aurelius", "seneca", "sun tzu", "musashi", "bijak",
+        "kebijaksanaan", "sejarah kuno", "pahlawan", "pengorbanan", "kesatria", "panglima",
+        "epik", "epic", "warrior", "dynasty", "empire", "honor", "destiny", "philosophy"
+      ]
+    },
+    "dokumenter_investigatif": {
+      "label": "Dokumenter Investigatif & Noir (POV 3 — Tajam & Kronologis)",
+      "tagline": "Cold-open misteri, fakta konkret, ketegangan & pengungkapan tajam",
+      "pov": "Orang ketiga analitis layaknya jurnalis investigasi / sutradara dokumenter premium",
+      "tone": "Dingin, tajam, penuh ketegangan intelektual, objektif tapi menghipnotis",
+      "pacing": "Terukur dengan ritme tegang: fakta tajam → jeda 0.6s → anomali → pengungkapan",
+      "sentence_rhythm": "Buka dengan angka, tahun, lokasi, atau kejadian nyata; pakai 'pattern interrupt' ('Namun, tidak ada yang menyangka...') di tengah",
+      "hook_style": "Cold-open fakta anomali, tragedi tersembunyi, atau kejatuhan besar yang bikin penasaran",
+      "ending_style": "Kesimpulan dingin yang membuka mata + pertanyaan reflektif tentang dampaknya hari ini",
+      "voice_direction": "Calm, sharp, investigative documentary narration with controlled suspense and 0.6s-0.8s tension beats",
+      "pause_sec": 0.65,
+      "recommended_vo": {
+        "studio_vo": ["florian_deep", "seraphina_chill", "brian_calm"],
+        "openvoice_lib": ["senja_misterius", "satria_diplomatik", "aruna_tv"],
+        "edge_tts": ["id_male_doc", "multi_andrew"]
+      },
+      "best_for_styles": ["dark_cinematic_documentary"],
+      "best_for_themes": ["biography_wisdom", "auto"],
+      "match_keywords": [
+        "skandal", "bangkrut", "krisis", "ekonomi", "bisnis", "monopoli", "korupsi",
+        "investigasi", "dokumenter", "misteri", "rahasia", "konspirasi", "kejatuhan",
+        "tragedi", "kasus", "kejahatan", "manipulasi", "psikologi gelap", "dark psychology",
+        "perusahaan", "miliar", "triliun", "saham", "bank", "sejarah modern", "perang dingin",
+        "fakta gelap", "tersembunyi", "hilang", "eksperimen", "scandal", "collapse",
+        "documentary", "mystery", "crime", "fraud", "empire fall", "geopolitik", "intelijen"
+      ]
+    },
+    "explainer_cerdas_editorial": {
+      "label": "Explainer Cerdas & Editorial (POV 2 — 'Kamu / Kita')",
+      "tagline": "Analogi visual jernih, rasa ingin tahu cepat & aha-moment layak save",
+      "pov": "Orang kedua ('Kamu' / 'Kita') — mentor cerdas yang ngobrol setara, nol jargon kaku",
+      "tone": "Tajam, jernih, enerjik terkendali, penuh rasa ingin tahu dan analogi konkret",
+      "pacing": "Sigap namun rapi (0.45s-0.6s antar transisi), menjaga momentum keingintahuan",
+      "sentence_rhythm": "Pertanyaan pemicu/fakta mengejutkan → analogi sederhana yang bisa dibayangkan mata → mekanisme sebab-akibat → takeaway praktis",
+      "hook_style": "Curiosity gap 'Kenapa / Bagaimana jika' atau mitos umum yang langsung dipatahkan",
+      "ending_style": "Aha-moment ringkas yang membuat penonton ingin menyimpan (Save) atau membagikan ke teman",
+      "voice_direction": "Clear, engaging, intelligent explainer narration with crisp articulation and snappy 0.5s transitions",
+      "pause_sec": 0.5,
+      "recommended_vo": {
+        "studio_vo": ["emma_creator", "remy_expressive", "ava_storyteller"],
+        "openvoice_lib": ["raka_kreator", "kirana_edukator", "bima_ekspresif"],
+        "edge_tts": ["id_male_fast", "multi_emma", "multi_brian"]
+      },
+      "best_for_styles": ["3d_visual_explainer", "minimalist_sketch_explainer", "cobalt_riso_editorial"],
+      "best_for_themes": ["biography_wisdom", "auto"],
+      "match_keywords": [
+        "kenapa", "mengapa", "bagaimana", "cara kerja", "what if", "bagaimana jika",
+        "sains", "ilmiah", "otak", "dopamin", "kebiasaan", "habit", "finansial", "uang",
+        "investasi", "menabung", "gaji", "produktivitas", "fokus", "belajar", "buku",
+        "bedah buku", "efek", "fenomena", "teori", "algoritma", "teknologi", "ai",
+        "kesehatan", "tubuh", "tidur", "psikologi", "bias", "keputusan", "explainer",
+        "science", "brain", "money", "productivity", "tips", "framework", "metode"
+      ]
+    },
+    "fabel_dongeng_hangat": {
+      "label": "Pendongeng Fabel & Hikmah Hangat (POV 3 — Lembut & Simbolis)",
+      "tagline": "Kisah hangat sarat makna, empatik, simbolis & menyentuh hati lintas usia",
+      "pov": "Orang ketiga pendongeng bijak yang lembut dan penuh empati",
+      "tone": "Hangat, ramah, menenangkan, penuh imajinasi, menyampaikan hikmah tanpa menggurui",
+      "pacing": "Mengalir lembut (0.65s-0.8s jeda), memberi ruang imajinasi bagi detail cerita",
+      "sentence_rhythm": "Pengantar latar hangat → karakter dengan keinginan/luka kecil → pilihan hati yang menyentuh → hikmah tersirat yang hangat",
+      "hook_style": "Situasi karakter unik yang langsung menumbuhkan simpati atau rasa sayang",
+      "ending_style": "Hikmah lembut yang tersirat dari tindakan karakter (bukan ceramah eksplisit)",
+      "voice_direction": "Warm, gentle, comforting storybook narration with affectionate pacing and soft 0.7s pauses",
+      "pause_sec": 0.7,
+      "recommended_vo": {
+        "studio_vo": ["ava_storyteller", "vivienne_elegant", "andrew_warm"],
+        "openvoice_lib": ["ceria_dongeng", "kirana_edukator", "darma_hangat", "laras_tenang"],
+        "edge_tts": ["id_female_calm", "multi_ava", "multi_andrew"]
+      },
+      "best_for_styles": ["pastel_papercraft_diorama", "whimsical_crayon_storybook", "kawaii_ink_doodle"],
+      "best_for_themes": ["biography_wisdom", "nusantara_epik", "auto"],
+      "match_keywords": [
+        "dongeng", "fabel", "hewan", "kelinci", "kucing", "burung", "pohon", "anak",
+        "ibu", "ayah", "keluarga", "nenek", "kakek", "sahabat", "persahabatan", "hikmah",
+        "teladan", "islami", "nabi", "ramadan", "sedekah", "syukur", "sabar", "kebaikan",
+        "desa", "kampung", "kecil", "mimpi", "harapan", "kisah nyata", "menyentuh",
+        "haru", "storybook", "fable", "fairy tale", "family", "kindness", "gratitude", "moral"
+      ]
+    },
+    "monolog_satir_observasional": {
+      "label": "Pengamat Tajam & Satir Halus (POV 1/2 — Ironis & Relatable)",
+      "tagline": "Sentilan cerdas, ironi hidup modern & observasi tajam yang memicu komentar",
+      "pov": "Orang pertama/kedua ('Kita' / 'Kamu') dengan sudut pandang pengamat urban yang jeli",
+      "tone": "Cerdas, ironis halus (deadpan wit), jujur, sedikit nakal namun tetap empatik — bukan sinis kasar",
+      "pacing": "Ritmis dan punchy (0.5s-0.65s jeda sebelum punchline ironis)",
+      "sentence_rhythm": "Setup kebiasaan normal → kontras ekspektasi vs realita → punchline ironis pendek yang menampar lembut",
+      "hook_style": "Pernyataan paradoks gaya hidup modern yang bikin penonton langsung merasa 'kok aku banget?'",
+      "ending_style": "Sentilan penutup atau pertanyaan ironis yang memancing penonton berdebat/berkomentar",
+      "voice_direction": "Witty, dry, conversational observational narration with sharp comedic-ironic timing and 0.55s beat pauses",
+      "pause_sec": 0.55,
+      "recommended_vo": {
+        "studio_vo": ["remy_expressive", "brian_calm", "emma_creator"],
+        "openvoice_lib": ["bima_ekspresif", "raka_kreator", "satria_diplomatik"],
+        "edge_tts": ["multi_brian", "multi_emma", "id_male_fast"]
+      },
+      "best_for_styles": ["cobalt_riso_editorial", "minimalist_sketch_explainer", "dark_cinematic_documentary"],
+      "best_for_themes": ["biography_wisdom", "auto"],
+      "match_keywords": [
+        "satir", "ironi", "ironis", "absurd", "hustle", "budaya kerja", "kantor", "korporat",
+        "meeting", "lembur", "gaji numpang lewat", "fomo", "flexing", "pamer", "pencitraan",
+        "gengsi", "scroll", "doomscrolling", "toxic", "produktivitas palsu", "sosmed",
+        "kota besar", "komuter", "macet", "kontradiksi", "paradoks", "hipokrit", "munafik",
+        "satire", "irony", "corporate", "rat race", "modern life", "consumerism", "konsumtif"
+      ]
+    }
+  }
+}

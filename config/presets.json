@@ -1,0 +1,76 @@
+{
+  "themes": {
+    "wuxia_xianxia": {
+      "label": "Wuxia / Xianxia Klasik (100% Referensi)",
+      "world_keywords": "ancient Chinese martial arts world, misty mountain peaks, bamboo forest, floating cultivation energy, traditional flowing hanfu robes, ancient sects",
+      "default_accents": ["emerald jade green", "warm golden amber", "stormy sunset ochre", "radiant celestial gold"],
+      "music_style": "Chinese Guofeng orchestral (erhu, guzheng, dizi flute, cinematic taiko drums, epic strings)"
+    },
+    "nusantara_epik": {
+      "label": "Epik Nusantara / Sejarah & Mitologi (Rekomendasi Pasar Indonesia)",
+      "world_keywords": "ancient Nusantara kingdom, misty volcanic temples, Majapahit stone reliefs, traditional Javanese/Archipelago warrior attire, batik-edged flowing selendang, keris aura, tropical mist",
+      "default_accents": ["keris crimson ember", "warm golden temple sunlight", "mystic turquoise mist", "aged bronze gold"],
+      "music_style": "Cinematic Javanese/Balinese Gamelan fused with epic orchestral strings, suling bamboo flute, and deep kendang/taiko percussion"
+    },
+    "dark_samurai": {
+      "label": "Dark Samurai / Sumi-e Feodal",
+      "world_keywords": "feudal Japan ronin era, windswept reed fields, torii gates in fog, torn haori kimono, katana glint, falling autumn maple leaves",
+      "default_accents": ["crimson vermilion red", "cold moonlit silver", "burnt autumn amber"],
+      "music_style": "Dark shakuhachi flute, shamisen plucks, heavy taiko war drums, moody cello"
+    },
+    "mythic_fantasy": {
+      "label": "Dark Mythic Fantasy / Lore Dunia",
+      "world_keywords": "ancient ruined citadel, colossal monoliths in mist, cloaked wanderer, ethereal runic light, swirling ink clouds, celestial eclipse",
+      "default_accents": ["ethereal cyan glow", "molten gold", "ashen violet"],
+      "music_style": "Epic dark fantasy orchestral choir, deep brass swells, haunting solo violin"
+    },
+    "biography_wisdom": {
+      "label": "Biografi Tokoh / Filosofi & Refleksi",
+      "world_keywords": "minimalist poetic ink-wash landscape, lone scholar silhouette, lantern light, drifting ink clouds, calm river and solitary boat, timeless calligraphy atmosphere",
+      "default_accents": ["warm lantern amber", "soft muted gold", "ink indigo"],
+      "music_style": "Minimalist contemplative strings, solo piano or guqin, soft atmospheric pads"
+    }
+  },
+  "platforms": {
+    "youtube_16_9": {
+      "label": "YouTube Landscape (16:9 Full HD)",
+      "width": 1920,
+      "height": 1080,
+      "fps": 30,
+      "aspect_ratio_prompt": "16:9 widescreen cinematic aspect ratio",
+      "subtitle_margin_v": 65,
+      "subtitle_font_size": 44,
+      "recommended_duration_sec": "60-300"
+    },
+    "reels_tiktok_9_16": {
+      "label": "TikTok / Reels / Shorts (9:16 Vertical)",
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "aspect_ratio_prompt": "9:16 vertical cinematic composition with subject centered in middle safe zone",
+      "subtitle_margin_v": 340,
+      "subtitle_font_size": 52,
+      "recommended_duration_sec": "30-60"
+    },
+    "square_1_1": {
+      "label": "Instagram / LinkedIn Feed (1:1 Square)",
+      "width": 1080,
+      "height": 1080,
+      "fps": 30,
+      "aspect_ratio_prompt": "1:1 square balanced painterly composition",
+      "subtitle_margin_v": 80,
+      "subtitle_font_size": 42,
+      "recommended_duration_sec": "30-90"
+    },
+    "cinema_21_9": {
+      "label": "Cinematic Ultrawide Trailer (21:9)",
+      "width": 2560,
+      "height": 1080,
+      "fps": 24,
+      "aspect_ratio_prompt": "21:9 anamorphic ultrawide epic cinema composition",
+      "subtitle_margin_v": 55,
+      "subtitle_font_size": 42,
+      "recommended_duration_sec": "45-180"
+    }
+  }
+}
