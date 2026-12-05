@@ -91,15 +91,15 @@ Clone repository ini ke folder skills Antigravity:
 
 **Windows (PowerShell):**
 ```powershell
-git clone https://github.com/husainaw/yaxstudio-cuda.git "$env:USERPROFILE\.gemini\config\skills\yaxstudio"
+git clone https://github.com/husainaw/yaxstudio-cuda.git "$env:USERPROFILE\.gemini\config\skills\yaxstudio-cuda"
 ```
 
 **macOS / Linux:**
 ```bash
-git clone https://github.com/husainaw/yaxstudio-cuda.git ~/.gemini/config/skills/yaxstudio
+git clone https://github.com/husainaw/yaxstudio-cuda.git ~/.gemini/config/skills/yaxstudio-cuda
 ```
 
-Setelah terpasang, panggil langsung di Antigravity dengan `/yaxstudio`.
+Setelah terpasang, panggil langsung di Antigravity dengan `/yaxstudio-cuda`.
 
 ---
 

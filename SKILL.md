@@ -1,5 +1,5 @@
 ---
-name: yaxstudio
+name: yaxstudio-cuda
 description: >-
   Autonomous Movie Director, Multi-Style 2.5D Animation Producer (10 styles: Shuimo
   Ink-Wash, Dark Documentary, 3D Explainer, Anime-Metaphor, Minimalist Sketch, Crayon
