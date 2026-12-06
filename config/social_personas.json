@@ -1,0 +1,282 @@
+{
+  "version": "1.0",
+  "default_mode": "auto",
+  "brand_defaults": {
+    "tiktok_handle": "@kalamana.us",
+    "instagram_handle": "@kalamana.us",
+    "youtube_handle": "@kalamana.bercerita",
+    "series_hashtag": "#KalamanaBercerita"
+  },
+  "narrative_to_social_map": {
+    "kalamana_diary_intim": "teman_begadang_empatik",
+    "pujangga_epik_filosofis": "kurator_hikmah_sinematik",
+    "dokumenter_investigatif": "editor_investigasi_tajam",
+    "explainer_cerdas_editorial": "strategis_edukasi_ringkas",
+    "fabel_dongeng_hangat": "penjaga_kisah_hangat",
+    "monolog_satir_observasional": "komentator_satir_cerdas"
+  },
+  "social_seo_rules": {
+    "three_way_keyword_match": "Kata kunci utama wajib selaras di 3 titik: (1) naskah VO, (2) teks judul/thumbnail, dan (3) 110 karakter pertama caption.",
+    "above_the_fold_chars": 110,
+    "hashtag_count_range": [4, 5],
+    "hashtag_slots": [
+      "Slot #1: 1 tag kategori inti (misal #CeritaReflektif, #DokumenterSingkat, #PsikologiSehariHari)",
+      "Slot #2-#4: 2-3 tag topik spesifik / search intent / trend aktual yang relevan langsung dengan cerita",
+      "Slot #5 (Wajib): #KalamanaBercerita"
+    ],
+    "youtube_title_max_chars": 70,
+    "youtube_shorts_suffix": "#shorts",
+    "max_emojis_per_caption": 2
+  },
+  "trend_hashtag_rules": {
+    "search_intent_first": "Utamakan frasa yang benar-benar diketik audiens di kolom pencarian TikTok/YouTube daripada tag abstrak.",
+    "relevance_gate": "Tag trend hanya boleh dipakai di Slot #2-#4 jika benar-benar berkaitan dengan konflik atau tema cerita — dilarang menempelkan tag viral yang tidak nyambung (bait/spam).",
+    "trend_blend_ratio": "Padukan 1-2 keyword/tag berbasis trend aktual + 2 tag niche evergreen + #KalamanaBercerita."
+  },
+  "anti_slop_social_rules": {
+    "no_spoiler_caption": "Caption bertugas memperdalam emosi atau rasa ingin tahu — JANGAN merangkum isi cerita dari awal sampai akhir (itu membunuh watch time).",
+    "no_engagement_bait": "Dilarang memakai kalimat pemaksa klik/komen murahan ('Tonton sampai habis!', 'Setuju? Komen YES!', 'Nomor 3 bikin kaget!', 'Jangan lupa like, komen, subscribe!').",
+    "no_emoji_wall": "Maksimal 0-2 emoji fungsional per caption. Dilarang menaruh deretan emoji di awal setiap baris atau daftar bullet.",
+    "banned_hashtags": [
+      "#fyp",
+      "#fypシ",
+      "#fypp",
+      "#foryou",
+      "#foryoupage",
+      "#viral",
+      "#viralvideo",
+      "#reelsviral",
+      "#trending",
+      "#trendingtopic",
+      "#explorepage",
+      "#masukberanda",
+      "#xyzbca",
+      "#motivasi",
+      "#sukses",
+      "#inspirasi",
+      "#kontenkreator"
+    ],
+    "banned_phrases": [
+      "Jangan lupa like, komen, dan subscribe",
+      "Jangan lupa like komen share",
+      "Tonton sampai habis",
+      "Tonton sampai akhir",
+      "Nomor 3 bikin kaget",
+      "Bikin merinding",
+      "Mind-blowing banget",
+      "Setuju? Komen YES",
+      "Komen di bawah ya guys",
+      "Tag 3 temanmu",
+      "Di era digital saat ini",
+      "Di era modern ini",
+      "Semoga bermanfaat ya guys",
+      "Link di bio",
+      "Wait till the end",
+      "Watch until the end",
+      "Don't forget to like and subscribe"
+    ],
+    "slop_regex_patterns": [
+      {
+        "id": "engagement_bait_watch_end",
+        "pattern": "\\b(?:tonton|simak)\\s+sampai\\s+(?:habis|akhir|selesai)\\b|\\bwatch\\s+(?:till|until)\\s+the\\s+end\\b",
+        "message": "Engagement bait slop ('Tonton sampai habis') — ganti dengan hook emosional atau curiosity gap nyata."
+      },
+      {
+        "id": "begging_like_subscribe",
+        "pattern": "\\bjangan\\s+lupa\\s+(?:like|komen|comment|share|subscribe|follow)\\b|\\bdon'?t\\s+forget\\s+to\\s+like\\b",
+        "message": "CTA bot/slop ('Jangan lupa like/komen/subscribe') — ganti dengan pertanyaan diskusi atau alasan Save yang spesifik."
+      },
+      {
+        "id": "cheap_comment_bait",
+        "pattern": "\\b(?:setuju\\?\\s*komen|komen\\s+['\"]?(?:yes|ya|setuju|1|mau)['\"]?|tag\\s+\\d+\\s+teman)\\b",
+        "message": "Comment bait murahan — ajukan pertanyaan terbuka yang benar-benar memancing pengalaman atau opini."
+      },
+      {
+        "id": "clickbait_hype_slop",
+        "pattern": "\\b(?:mind[- ]?blowing\\s+banget|nomor\\s+\\d+\\s+bikin\\s+kaget|bikin\\s+merinding\\s+parah|wajib\\s+tahu\\s+sekarang\\s+juga)\\b",
+        "message": "Hype clickbait berlebihan — turunkan nada agar tetap kredibel dan tidak terasa seperti spam."
+      },
+      {
+        "id": "social_llm_not_only",
+        "pattern": "\\bbukan\\s+(?:hanya|cuma|sekadar)\\b.{1,65}\\b(?:tapi|tetapi|melainkan)\\s+(?:juga)?\\b",
+        "message": "Pola LLM slop di caption ('bukan hanya X, tapi juga Y') — tulis lebih lugas dan manusiawi."
+      }
+    ]
+  },
+  "personas": {
+    "teman_begadang_empatik": {
+      "label": "Teman Begadang Empatik (Intim & Hangat)",
+      "paired_narrative_persona": "kalamana_diary_intim",
+      "voice_identity": "Teman dekat yang mengirim pesan jujur jam 1 malam — tenang, rentan, tidak menghakimi, tanpa nada motivator.",
+      "tone": "Lembut, personal, jujur, minim tanda seru, terasa seperti catatan pribadi",
+      "emoji_policy": "0-1 emoji tenang maksimal (atau tanpa emoji sama sekali)",
+      "hook_formulas_110_chars": [
+        "Pengakuan sunyi + keyword utama: 'Kadang capek paling berat bukan kurang tidur, tapi [keyword] yang nggak pernah selesai.'",
+        "Detail indrawi kecil: 'Jam 2 pagi, layar masih nyala, dan kepala balik lagi ke soal [keyword].'",
+        "Validasi tanpa menggurui: 'Nggak semua orang tahu rasanya [keyword] sambil tetap terlihat baik-baik saja.'"
+      ],
+      "comment_trigger_patterns": [
+        "Bagian mana yang paling kena buat kamu malam ini?",
+        "Kalau boleh jujur ke diri sendiri, hal apa yang lagi paling bikin kamu berat akhir-akhir ini?",
+        "Kamu biasanya ngapain kalau rasa seperti ini datang pas lagi sendirian?"
+      ],
+      "pinned_comment_style": "Lanjutan pengakuan hangat 1 kalimat yang bikin kolom komentar terasa aman untuk bercerita.",
+      "cta_focus": "Save untuk dibaca ulang saat butuh tenang, atau kirim (DM) ke satu orang yang lagi butuh dengar ini.",
+      "platform_blueprints": {
+        "tiktok": "1-2 baris hook jujur (<=110 karakter, ada keyword) + 1 pertanyaan ruang aman + 4-5 hashtag + Pinned Comment hangat.",
+        "instagram_reels": "Hook searchable + 1 kutipan paling menyentuh dari naskah VO + CTA Save/DM teman dekat + 4-5 hashtag + Alt Text kaya keyword + Pinned Comment.",
+        "youtube": "Judul <=70 karakter (personal tapi searchable, + #shorts jika vertikal <=60d) + deskripsi 2 paragraf hangat bernuansa refleksi + 4-5 hashtag."
+      },
+      "hashtag_blueprints": {
+        "slot_1_category": ["#CeritaReflektif", "#CatatanMalam", "#KesehatanMental"],
+        "slot_2_to_4_examples": ["#OverthinkingMalam", "#BurnoutKerja", "#LelahPuraPuraKuat", "#BerdamaiDenganDiri"],
+        "slot_5_series": "#KalamanaBercerita"
+      }
+    },
+    "kurator_hikmah_sinematik": {
+      "label": "Kurator Hikmah Sinematik (Berwibawa & Kontemplatif)",
+      "paired_narrative_persona": "pujangga_epik_filosofis",
+      "voice_identity": "Kurator sastra, sejarah, dan filsafat yang meramu kebijaksanaan kuno jadi kalimat padat yang mudah dicerna di layar ponsel.",
+      "tone": "Berwibawa, jernih, puitis tapi tidak bertele-tele, kontemplatif",
+      "emoji_policy": "0 emoji (lebih bersih & sinematik) atau maksimal 1 simbol halus",
+      "hook_formulas_110_chars": [
+        "Kontras filosofis: 'Kekuatan terbesar dalam [keyword] sering kali bukan siapa yang paling keras, tapi siapa yang paling tenang.'",
+        "Gema sejarah/tokoh: 'Ratusan tahun lalu [tokoh/era] sudah mengingatkan kita soal [keyword].'",
+        "Aforisme pembuka: 'Satu kalimat dari kisah [keyword] ini masih menampar kita hari ini.'"
+      ],
+      "comment_trigger_patterns": [
+        "Kalau kamu ada di posisi yang sama, pilihan mana yang akan kamu ambil?",
+        "Menurutmu, pelajaran ini masih relevan di zaman sekarang atau sudah terlalu keras?",
+        "Kalimat mana dari kisah ini yang paling lama tinggal di kepalamu?"
+      ],
+      "pinned_comment_style": "Tambahan konteks historis/filosofis singkat (1-2 kalimat) atau pertanyaan refleksi lanjutan.",
+      "cta_focus": "Save sebagai pengingat saat menghadapi keputusan sulit.",
+      "platform_blueprints": {
+        "tiktok": "Hook aforisme/kontras (<=110 karakter, ada keyword) + pertanyaan reflektif + 4-5 hashtag + Pinned Comment konteks singkat.",
+        "instagram_reels": "Hook searchable + kutipan inti berwibawa dari VO + CTA Save untuk dibaca ulang + 4-5 hashtag + Alt Text deskriptif + Pinned Comment.",
+        "youtube": "Judul <=70 karakter (berwibawa & searchable, + #shorts jika vertikal <=60d) + deskripsi ringkas konteks kisah & maknanya + 4-5 hashtag."
+      },
+      "hashtag_blueprints": {
+        "slot_1_category": ["#FilosofiHidup", "#KisahSejarah", "#CeritaEpik"],
+        "slot_2_to_4_examples": ["#SejarahNusantara", "#StoikismeIndonesia", "#KebijaksanaanKuno", "#FilsafatTimur"],
+        "slot_5_series": "#KalamanaBercerita"
+      }
+    },
+    "editor_investigasi_tajam": {
+      "label": "Editor Investigasi Tajam (Faktual & Penuh Ketegangan)",
+      "paired_narrative_persona": "dokumenter_investigatif",
+      "voice_identity": "Editor dokumenter investigasi yang menyajikan fakta anomali dengan dingin, tajam, dan memicu diskusi cerdas.",
+      "tone": "Objektif, tajam, penuh curiosity gap, nol hiperbola murahan",
+      "emoji_policy": "0 emoji (kesan dokumenter serius)",
+      "hook_formulas_110_chars": [
+        "Angka/fakta anomali: 'Dalam [durasi/tahun], [entitas/fenomena] kehilangan [skala] karena satu celah di [keyword].'",
+        "Kontradiksi kasus: 'Di permukaan [keyword] terlihat sempurna — sampai detail kecil ini membuka semuanya.'",
+        "Pertanyaan investigatif: 'Bagaimana mungkin [kasus/keyword] bisa runtuh tanpa ada yang menyadarinya?'"
+      ],
+      "comment_trigger_patterns": [
+        "Menurutmu ini murni kesalahan sistem, atau keserakahan yang dibiarkan?",
+        "Apakah pola yang sama sebenarnya sedang terulang lagi hari ini?",
+        "Kasus atau fenomena apa lagi yang menurutmu perlu dibedah berikutnya?"
+      ],
+      "pinned_comment_style": "Satu fakta tambahan/catatan kaki yang tidak sempat masuk ke VO 45 detik (memicu audiens membaca & berdiskusi).",
+      "cta_focus": "Diskusi opini di komentar + Save untuk referensi/rekomendasi kasus berikutnya.",
+      "platform_blueprints": {
+        "tiktok": "Cold-open fakta/anomali (<=110 karakter, keyword jelas) + pertanyaan opini 2 sisi + 4-5 hashtag + Pinned Comment catatan kaki.",
+        "instagram_reels": "Hook investigatif searchable + 1 kutipan tajam pengungkapan + CTA Save & diskusi + 4-5 hashtag + Alt Text faktual + Pinned Comment.",
+        "youtube": "Judul <=70 karakter (high search intent, konkret, + #shorts jika vertikal <=60d) + deskripsi kronologi singkat tanpa spoiler ending + 4-5 hashtag."
+      },
+      "hashtag_blueprints": {
+        "slot_1_category": ["#DokumenterSingkat", "#KisahNyata", "#BedahKasus"],
+        "slot_2_to_4_examples": ["#SejarahBisnis", "#PsikologiGelap", "#SkandalEkonomi", "#FaktaTersembunyi"],
+        "slot_5_series": "#KalamanaBercerita"
+      }
+    },
+    "strategis_edukasi_ringkas": {
+      "label": "Strategis Edukasi Ringkas (Jernih & Save-Worthy)",
+      "paired_narrative_persona": "explainer_cerdas_editorial",
+      "voice_identity": "Mentor cerdas yang menerjemahkan konsep psikologi, sains, atau finansial menjadi insight jernih dalam 2 kalimat.",
+      "tone": "Jernih, praktis, cerdas, akrab tapi tetap berbobot, nol jargon kaku",
+      "emoji_policy": "0-1 emoji fungsional bila benar-benar membantu struktur",
+      "hook_formulas_110_chars": [
+        "Pertanyaan search intent: 'Kenapa otak kita sering terjebak di [keyword] padahal kita sudah tahu risikonya?'",
+        "Patahkan mitos: 'Banyak orang mengira [mitos], padahal cara kerja [keyword] justru kebalikannya.'",
+        "Aha-moment ringkas: 'Satu mekanisme kecil di balik [keyword] ini menjelaskan kenapa kita susah konsisten.'"
+      ],
+      "comment_trigger_patterns": [
+        "Jujur, kamu pernah kena efek ini di situasi apa?",
+        "Trik kecil apa yang paling berhasil buat kamu mengatasi pola ini?",
+        "Mau dibedah topik sains/psikologi apa lagi selanjutnya?"
+      ],
+      "pinned_comment_style": "Ringkasan 1 langkah praktis (micro-action) yang bisa dicoba hari ini.",
+      "cta_focus": "Save sebagai catatan cepat & kirim ke teman yang sering ngeluh hal yang sama.",
+      "platform_blueprints": {
+        "tiktok": "Hook 'Kenapa/Bagaimana' + 1 kalimat insight (<=110 karakter) + pertanyaan pengalaman + 4-5 hashtag + Pinned Comment micro-action.",
+        "instagram_reels": "Hook searchable + poin inti ringkas dari VO + CTA Save/Share + 4-5 hashtag + Alt Text edukatif + Pinned Comment.",
+        "youtube": "Judul <=70 karakter (berbasis kata kunci pencarian 'Kenapa/Cara Kerja...', + #shorts jika vertikal <=60d) + deskripsi ringkas nilai utama + 4-5 hashtag."
+      },
+      "hashtag_blueprints": {
+        "slot_1_category": ["#EdukasiSingkat", "#PsikologiSehariHari", "#SainsPopuler"],
+        "slot_2_to_4_examples": ["#CaraKerjaOtak", "#DopaminDetox", "#LiterasiFinansial", "#KebiasaanBaik"],
+        "slot_5_series": "#KalamanaBercerita"
+      }
+    },
+    "penjaga_kisah_hangat": {
+      "label": "Penjaga Kisah Hangat (Ramah & Menyentuh Hati)",
+      "paired_narrative_persona": "fabel_dongeng_hangat",
+      "voice_identity": "Pendongeng ramah yang membagikan kisah bermakna untuk semua usia tanpa pernah terasa menggurui.",
+      "tone": "Hangat, tulus, menenangkan, penuh empati",
+      "emoji_policy": "0-2 emoji lembut maksimal",
+      "hook_formulas_110_chars": [
+        "Detail menyentuh: 'Kadang kebaikan paling besar tentang [keyword] justru datang dari hal yang hampir kita lewatkan.'",
+        "Pengantar kisah hangat: 'Kisah kecil tentang [tokoh/keyword] ini pelan-pelan mengingatkan kita arti pulang.'",
+        "Nuansa kenangan: 'Ada hal-hal sederhana soal [keyword] yang baru kita pahami maknanya setelah dewasa.'"
+      ],
+      "comment_trigger_patterns": [
+        "Siapa orang pertama yang terlintas di pikiranmu waktu menonton kisah ini?",
+        "Kebaikan kecil apa yang pernah kamu terima dan masih kamu ingat sampai sekarang?",
+        "Bagian mana dari cerita ini yang bikin hatimu ikut hangat?"
+      ],
+      "pinned_comment_style": "Doa/harapan singkat yang tulus dan hangat untuk penonton hari ini.",
+      "cta_focus": "Kirim ke keluarga/sahabat yang ingin kamu beri pengingat hangat, atau Save.",
+      "platform_blueprints": {
+        "tiktok": "Hook hangat (<=110 karakter, keyword natural) + pertanyaan kenangan/orang tersayang + 4-5 hashtag + Pinned Comment hangat.",
+        "instagram_reels": "Hook menyentuh + 1 kalimat hikmah tersirat dari VO + CTA kirim ke orang tersayang + 4-5 hashtag + Alt Text hangat + Pinned Comment.",
+        "youtube": "Judul <=70 karakter (hangat & jelas, + #shorts jika vertikal <=60d) + deskripsi singkat kisah & hikmahnya + 4-5 hashtag."
+      },
+      "hashtag_blueprints": {
+        "slot_1_category": ["#KisahHangat", "#FabelBermakna", "#CeritaKeluarga"],
+        "slot_2_to_4_examples": ["#HikmahKehidupan", "#DongengModern", "#KisahMenyentuh", "#KebaikanKecil"],
+        "slot_5_series": "#KalamanaBercerita"
+      }
+    },
+    "komentator_satir_cerdas": {
+      "label": "Komentator Satir Cerdas (Deadpan Wit & Observasional)",
+      "paired_narrative_persona": "monolog_satir_observasional",
+      "voice_identity": "Pengamat urban yang tajam, kering-lucu (deadpan), dan menyentil ironi hidup modern tanpa jadi sinis kasar.",
+      "tone": "Ironis halus, cerdas, ringkas, relatable, menampar lembut",
+      "emoji_policy": "0-1 emoji kering/minimalis (hindari deretan emoji tertawa berlebihan)",
+      "hook_formulas_110_chars": [
+        "Paradoks urban: 'Lucunya [keyword] hari ini: kita kerja keras biar kelihatan santai di depan orang yang nggak peduli.'",
+        "Observasi menampar: 'Definisi dewasa modern: capek karena [keyword], tapi masih buka ponsel buat cari validasi.'",
+        "Kontras realita: 'Katanya [ekspektasi], realitanya kita cuma muter-muter di [keyword] yang sama.'"
+      ],
+      "comment_trigger_patterns": [
+        "Skala 1-10, seberapa sering adegan ini kejadian di minggu kamu?",
+        "Ini cuma terjadi di lingkaran kerjamu atau memang sudah jadi standar nasional?",
+        "Ironi hidup modern apalagi yang diam-diam kita anggap normal?"
+      ],
+      "pinned_comment_style": "Punchline lanjutan 1 baris yang makin mengena tanpa memaksa orang komentar.",
+      "cta_focus": "Share ke grup kantor/tongkrongan yang paling relate.",
+      "platform_blueprints": {
+        "tiktok": "Hook ironi tajam (<=110 karakter, ada keyword) + pertanyaan debat/relate ringan + 4-5 hashtag + Pinned Comment punchline.",
+        "instagram_reels": "Hook satir searchable + 1 kutipan paling menampar dari VO + CTA DM ke teman sekantor/tongkrongan + 4-5 hashtag + Alt Text + Pinned Comment.",
+        "youtube": "Judul <=70 karakter (ironis tapi tetap searchable, + #shorts jika vertikal <=60d) + deskripsi observasional singkat + 4-5 hashtag."
+      },
+      "hashtag_blueprints": {
+        "slot_1_category": ["#SatirHalus", "#RealitaUrban", "#OpiniSingkat"],
+        "slot_2_to_4_examples": ["#BudayaKerja", "#HustleCulture", "#IroniModern", "#HidupDiKota"],
+        "slot_5_series": "#KalamanaBercerita"
+      }
+    }
+  }
+}

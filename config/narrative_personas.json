@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "default_mode": "auto",
   "storytelling_craft": {
     "hook_patterns_3s": [
@@ -24,17 +24,84 @@
     "loop_ending_rule": "Untuk 9:16 Shorts/Reels/TikTok, usahakan kalimat penutup bergema kembali ke Hook pertama secara tematik/emosional agar meningkatkan rewatch rate.",
     "anti_cliche_banlist": [
       "Di era modern ini",
+      "Di era digital saat ini",
       "Di zaman yang serba cepat",
+      "Di dunia yang serba cepat",
       "Pernahkah kamu berpikir tentang",
-      "Halo semuanya / Selamat datang di video ini",
+      "Pernahkah kamu bertanya-tanya",
+      "Halo semuanya",
+      "Selamat datang di video ini",
       "Bukan hanya X, tapi juga Y",
       "Pada akhirnya, semua kembali kepada diri kita sendiri",
       "Sebuah perjalanan yang tak terlupakan",
       "Mari kita selami lebih dalam",
+      "Mari kita bahas lebih dalam",
       "Dalam dunia yang penuh dengan",
+      "Di balik layar yang megah",
+      "Tanpa kita sadari, sebenarnya",
+      "Yuk mulai sekarang",
+      "Ingatlah bahwa",
+      "Semoga bermanfaat",
       "In today's fast-paced world",
-      "Let's dive deep into"
-    ]
+      "In a world where",
+      "Have you ever wondered",
+      "Let's dive deep into",
+      "It's not just about"
+    ],
+    "anti_slop_rules": {
+      "concrete_detail_rule": "Minimal 1 detail indrawi/objek konkret (jam, lokasi, suara, angka, benda nyata seperti kopi dingin, struk listrik, layar retak) di setiap 2 shot. Hindari menumpuk kata sifat abstrak kosong.",
+      "anti_me_too_trend_rule": "Jika mengangkat topik trending, wajib hadirkan sudut pandang pembeda (kontras, paradoks, subteks batin, atau perspektif tak terduga) — dilarang sekadar merangkum berita/opini umum seperti 500 akun AI lain.",
+      "anti_preachy_ending_rule": "Dilarang menutup cerita dengan ceramah/khotbah motivator generik ('Yuk mulai berubah', 'Ingatlah bahwa...', 'Jangan lupa bersyukur'). Biarkan emosi atau tindakan karakter menyampaikan maknanya.",
+      "anti_flat_sequence_rule": "Hindari urutan kronologi datar 'Lalu... kemudian... selanjutnya...' tanpa gesekan sebab-akibat.",
+      "max_words_per_shot_warning_id": 24,
+      "max_words_per_shot_warning_en": 28,
+      "llm_ism_regex_patterns": [
+        {
+          "id": "not_only_but_also_id",
+          "pattern": "\\bbukan\\s+(?:hanya|cuma|sekadar|sekedar)\\b.{1,70}\\b(?:tapi|tetapi|melainkan)\\s+(?:juga)?\\b",
+          "message": "Pola klise LLM 'bukan hanya X, tapi juga Y' — tulis langsung inti kalimatnya."
+        },
+        {
+          "id": "not_about_a_its_b_id",
+          "pattern": "\\bini\\s+bukan\\s+(?:soal|tentang)\\b.{1,55}\\b(?:ini|melainkan|tapi)\\s+(?:soal|tentang)\\b",
+          "message": "Pola klise LLM 'ini bukan soal A, ini soal B' — ganti dengan observasi konkret."
+        },
+        {
+          "id": "not_just_but_also_en",
+          "pattern": "\\bit(?:'s|\\s+is)\\s+not\\s+(?:just|only|merely)\\b.{1,60}\\bit(?:'s|\\s+is|but\\s+also)\\b",
+          "message": "English LLM-ism 'it's not just X, it's Y' — rewrite directly."
+        },
+        {
+          "id": "behind_x_lies_y_id",
+          "pattern": "\\bdi\\s+balik\\b.{1,50}\\b(?:ternyata\\s+)?(?:tersimpan|tersembunyi|ada\\s+rahasia)\\b",
+          "message": "Pola klise 'di balik X ternyata tersimpan Y' — tunjukkan kontrasnya langsung tanpa formula generik."
+        },
+        {
+          "id": "preachy_closing_id",
+          "pattern": "\\b(?:yuk\\s+mulai|ingatlah\\s+bahwa|jadi\\s+mulai\\s+sekarang|pada\\s+akhirnya\\s+semua\\s+kembali|semoga\\s+bermanfaat)\\b",
+          "message": "Penutup bernada khotbah/motivator generik — ganti dengan gema emosional atau kalimat reflektif tajam."
+        },
+        {
+          "id": "generic_hook_id",
+          "pattern": "^\\s*(?:halo\\s+semuanya|selamat\\s+datang|pernahkah\\s+(?:kamu|kalian|anda)|di\\s+era\\s+(?:modern|digital)|di\\s+(?:zaman|dunia)\\s+yang\\s+serba\\s+cepat)",
+          "message": "Pembuka generik/slop terdeteksi — buka langsung dengan In Medias Res, paradoks, atau detail indrawi."
+        },
+        {
+          "id": "flat_then_chain_id",
+          "pattern": "^\\s*(?:lalu|kemudian|selanjutnya|setelah\\s+itu),?\\s+",
+          "message": "Awal shot datar ('Lalu/Kemudian/Selanjutnya') — gunakan transisi sebab-akibat ('Tapi', 'Karena itu', 'Sampai')."
+        }
+      ]
+    },
+    "trend_alignment_rules": {
+      "channel_ratio": "70% Trend-Aligned Evergreen (isu/emosi yang sedang hangat dibawakan dengan lensa mendalam & tahan lama) + 30% Pure Evergreen / Signature Series.",
+      "layers": {
+        "layer_1_macro_emotion": "Keresahan kultural bulanan (burnout, kesepian urban, layoff anxiety, FOMO finansial, dopamine fatigue) → menentukan konflik inti cerita.",
+        "layer_2_topic_search_intent": "Topik, fenomena, buku, atau kasus yang naik di TikTok/YouTube/Google Search mingguan → menentukan sudut pandang (angle) & Hook 3 detik.",
+        "layer_3_language_and_hashtags": "Kosakata alami audiens & frasa pencarian aktual → menentukan diksi naskah, judul SEO, dan 4-5 niche hashtags."
+      },
+      "saturation_filter": "Jika sebuah berita viral sudah 24-48 jam dan dibahas seragam oleh ratusan akun, jangan ulang faktanya — ambil 'second-order angle' (dampak psikologis, ironi tersembunyi, atau paralel sejarah)."
+    }
   },
   "personas": {
     "kalamana_diary_intim": {
